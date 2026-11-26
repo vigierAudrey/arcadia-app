@@ -56,6 +56,14 @@ En pratique : une première passe en `simulation` pour regarder, une seconde en
 | T TCI / PSE | `B5. Les ressources en énergie et le développement durable` | 4 séances, 23 activités | [`mapping-pedagogique-t-tci-b5.md`](mapping-pedagogique-t-tci-b5.md) |
 | T AAGA / PSE | `C1. Les différents contrats de travail` | 3 séances, 25 activités | [`mapping-pedagogique-t-aaga.md`](mapping-pedagogique-t-aaga.md) |
 | T AAGA / PSE | `C5. Les risques liés à l’activité physique du métier` | 3 séances, 36 activités | [`mapping-pedagogique-t-aaga-c5.md`](mapping-pedagogique-t-aaga-c5.md) |
+| T AAGA / PSE | `C4. La démarche de prévention appliquée à un risque spécifique au métier` | 3 séances, 41 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `C6. Les acteurs et les organismes de la prévention` | 2 séances, 26 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `C7. Le suivi médical des salariés et la vaccination` | 2 séances, 27 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `A2. Le sommeil, un rythme biologique` | 2 séances, 26 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `A7. L’alimentation adaptée à son activité` | 3 séances, 37 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `D2. Le budget` | 2 séances, 26 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `D1. L’assurance` | 2 séances, 26 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
+| T AAGA / PSE | `D3. Les achats` | 2 séances, 27 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
 | T AAGA / Bloc 2 | `CT3. Cadre d’intervention, autonomie et ressources` | 7 séances, 52 activités | [`mapping-pedagogique-t-aaga-bloc2.md`](mapping-pedagogique-t-aaga-bloc2.md) |
 
 ## Équilibrer les blocs d'une séance

@@ -31,6 +31,14 @@ import { pseTAeroC10Sequence } from "./pse-taero-c10";
 import { pseTAeroC11Sequence } from "./pse-taero-c11";
 import { pseTAeroC12Sequence } from "./pse-taero-c12";
 import { pseTAagaC1Sequence } from "./pse-taaga-c1";
+import { pseTAagaC4Sequence } from "./pse-taaga-c4";
+import { pseTAagaC6Sequence } from "./pse-taaga-c6";
+import { pseTAagaC7Sequence } from "./pse-taaga-c7";
+import { pseTAagaA2Sequence } from "./pse-taaga-a2";
+import { pseTAagaA7Sequence } from "./pse-taaga-a7";
+import { pseTAagaD2Sequence } from "./pse-taaga-d2";
+import { pseTAagaD1Sequence } from "./pse-taaga-d1";
+import { pseTAagaD3Sequence } from "./pse-taaga-d3";
 import { pseTAagaC5Sequence } from "./pse-taaga-c5";
 import { pseTTciA9Sequence } from "./pse-ttci-a9";
 import { pseTTciB5Sequence } from "./pse-ttci-b5";
@@ -367,6 +375,70 @@ export const contentImports: readonly ContentImport[] = [
     teachingArea: "PSE",
     teachingAreaKind: TeachingAreaKind.SUBJECT,
     sequence: pseTAagaC5Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaC4Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaC6Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaC7Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaA2Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaA7Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaD2Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaD1Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "PSE",
+    teachingAreaKind: TeachingAreaKind.SUBJECT,
+    sequence: pseTAagaD3Sequence,
   },
   {
     program: "CAP",
