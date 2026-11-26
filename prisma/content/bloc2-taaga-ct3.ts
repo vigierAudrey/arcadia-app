@@ -2,7 +2,10 @@ import type { InitialLearningSequence } from "./catalog-types";
 
 // Séquence Bloc 2 de T AAGA — module CT3 « Recueillir les informations,
 // s'informer sur les éléments du contexte et de la situation professionnels ».
-// Correspond à la séquence 1 de la progression annuelle du Bloc 2.
+// Correspond à la séquence 1 de la progression annuelle du Bloc 2. Les trois
+// dernières séances (ajoutées le 2026-11-26) reprennent les séances 8, 9 et 10
+// de la séquence 2, consacrées à CT3.3 : voir
+// docs/mapping-pedagogique-t-aaga-bloc2-s2-s6.md.
 // Traçabilité complète des sources : docs/mapping-pedagogique-t-aaga-bloc2.md
 //
 // Ce module est la source unique de ce contenu : il alimente à la fois le seed
@@ -814,6 +817,453 @@ export const bloc2TAagaCt3Sequence: InitialLearningSequence = {
             ],
             explanation:
               "Le module CT3 réunit trois compétences : identifier le cadre de son intervention, prendre en compte le degré d’autonomie, identifier les ressources et les contraintes techniques.",
+          },
+        },
+      ],
+    },
+    {
+      title: "Repérer les ressources et les contraintes avant d’intervenir",
+      description:
+        "Tu vas apprendre à lire une chambre, un chariot et un protocole avant d’agir, et à savoir quand appliquer, arrêter ou alerter.",
+      activities: [
+        {
+          title: "À retenir : le contexte de l’activité",
+          type: "content",
+          instructions: "Repérer les éléments à vérifier avant de commencer une activité.",
+          payload: {
+            body: "Avant d’agir, je repère le contexte de l’activité : le lieu, les équipements, les matériels, les produits disponibles et le protocole applicable.\n\nUne ressource technique est un élément disponible qui aide à réaliser l’activité en sécurité : barres d’appui, sonnette, éclairage, chariot complet.\n\nUne contrainte technique limite ou empêche l’intervention : tapis, sol mouillé, chariot incomplet, prise inaccessible.\n\nJe lis le protocole affiché avant de préparer mon matériel. Je n’utilise ni un produit sans étiquette ni un matériel défectueux.\n\nJ’exploite ce qui est disponible, je reste dans mes limites de rôle et je signale au professionnel compétent ce qui manque ou ne convient pas.",
+          },
+        },
+        {
+          title: "Jeu : ressource ou contrainte dans la chambre de M. Karim",
+          type: "sorting",
+          instructions: "Classer chaque élément de la chambre en ressource ou en contrainte.",
+          payload: {
+            prompt: "La chambre de M. Karim a été réaménagée après une fuite. Range chaque élément.",
+            categories: [
+              { id: "ressource", label: "Ressource technique" },
+              { id: "contrainte", label: "Contrainte technique" },
+            ],
+            items: [
+              { id: "barres", label: "Barres d’appui dans la salle d’eau", categoryId: "ressource" },
+              { id: "sonnette", label: "Sonnette à portée de main", categoryId: "ressource" },
+              { id: "eclairage", label: "Éclairage de nuit en état de marche", categoryId: "ressource" },
+              { id: "tapis", label: "Tapis devant le lit", categoryId: "contrainte" },
+              { id: "sol", label: "Sol fraîchement lavé", categoryId: "contrainte" },
+              { id: "chariot", label: "Chariot d’entretien pas réapprovisionné", categoryId: "contrainte" },
+              { id: "prise", label: "Prise électrique cachée derrière le fauteuil", categoryId: "contrainte" },
+            ],
+            explanation:
+              "Une ressource aide à réaliser l’activité, une contrainte la limite. Le repérage se fait avant de commencer, pas pendant le geste.",
+          },
+        },
+        {
+          title: "Jeu : appliquer, arrêter ou alerter",
+          type: "matching",
+          instructions: "Identifier la bonne décision pour chaque situation.",
+          payload: {
+            prompt: "Relie chaque situation à la décision de l’agent.",
+            pairs: [
+              { id: "sol", left: "Le sol vient d’être lavé et M. Karim veut traverser", right: "Sécuriser le passage et l’accompagner ou le faire patienter" },
+              { id: "flacon", left: "Un flacon n’a pas d’étiquette", right: "Ne pas l’utiliser et alerter le professionnel chargé des produits" },
+              { id: "gants", left: "Il reste deux paires de gants dans le chariot", right: "Poursuivre l’activité et signaler l’état du stock" },
+              { id: "barre", left: "La barre d’appui de la salle d’eau bouge", right: "Ne pas l’utiliser, baliser et alerter la maintenance" },
+              { id: "produit", left: "Le protocole demande un produit absent de la réserve", right: "Ne pas le remplacer soi-même et alerter le relais" },
+            ],
+            explanation:
+              "Chaque décision suit le protocole et reste dans les limites du rôle : on sécurise, on n’improvise pas et on signale.",
+          },
+        },
+        {
+          title: "Jeu : le vocabulaire du contexte",
+          type: "matching",
+          instructions: "Définir chaque mot en le reliant à son sens.",
+          payload: {
+            prompt: "Relie chaque mot à sa définition.",
+            pairs: [
+              { id: "contexte", left: "Contexte de l’activité", right: "Lieu, équipements, matériels et produits disponibles pour l’activité" },
+              { id: "ressource", left: "Ressource technique", right: "Élément disponible qui aide à réaliser l’activité en sécurité" },
+              { id: "contrainte", left: "Contrainte technique", right: "Élément qui limite ou empêche l’intervention" },
+              { id: "protocole", left: "Protocole", right: "Document qui indique le matériel, les produits et les étapes à respecter" },
+            ],
+            explanation: "Connaître ces mots aide à décrire une situation de travail avec précision.",
+          },
+        },
+        {
+          title: "Quiz : ce qui manque dans le chariot",
+          type: "qcm",
+          instructions: "Repérer ce qui manque ou ne peut pas être utilisé dans le chariot.",
+          payload: {
+            question: "Le chariot contient peu de lavettes propres, un seul sac à déchets, un détergent-désinfectant, un flacon sans étiquette et des gants taille L uniquement. Ton binôme porte du M. Qu’est-ce qui pose problème ? Plusieurs réponses sont possibles.",
+            choices: [
+              { id: "lavettes", label: "Les lavettes en nombre insuffisant" },
+              { id: "sacs", label: "Un seul sac à déchets" },
+              { id: "flacon", label: "Le flacon sans étiquette" },
+              { id: "gants", label: "Les gants qui ne sont pas à la bonne taille" },
+              { id: "detergent", label: "Le détergent-désinfectant étiqueté" },
+            ],
+            correctChoiceIds: ["lavettes", "sacs", "flacon", "gants"],
+            explanation:
+              "Le produit étiqueté prévu par le protocole est utilisable. Le reste est à compléter ou à écarter, et à signaler.",
+          },
+        },
+        {
+          title: "Quiz : avant de préparer le chariot",
+          type: "qcm",
+          instructions: "Indiquer le document à lire avant de préparer le chariot.",
+          payload: {
+            question: "Quel document lis-tu avant de préparer ton chariot ?",
+            choices: [
+              { id: "protocole", label: "Le protocole d’entretien affiché dans la réserve" },
+              { id: "menu", label: "Le menu de la semaine" },
+              { id: "planning", label: "Le planning des animations" },
+            ],
+            correctChoiceIds: ["protocole"],
+            explanation: "Le protocole indique le matériel, les produits, l’ordre des surfaces et le temps d’action.",
+          },
+        },
+        {
+          title: "Quiz : quand repérer le contexte",
+          type: "qcm",
+          instructions: "Identifier le bon moment pour repérer le contexte.",
+          payload: {
+            question: "À quel moment repères-tu les ressources et les contraintes de la chambre ?",
+            choices: [
+              { id: "avant", label: "Avant de commencer l’activité" },
+              { id: "pendant", label: "Pendant le geste, au fur et à mesure" },
+              { id: "apres", label: "Après l’activité, pour la traçabilité" },
+            ],
+            correctChoiceIds: ["avant"],
+            explanation: "Repérer avant d’agir permet de préparer le bon matériel et d’éviter de créer un danger en cours d’activité.",
+          },
+        },
+        {
+          title: "Vrai ou faux : remplacer un produit absent",
+          type: "true_false",
+          instructions: "Justifier la réponse avec les limites du rôle.",
+          payload: {
+            statement: "Si le produit prévu manque, l’agent peut en prendre un autre de la réserve qui lui semble équivalent.",
+            correctAnswer: false,
+            explanation: "Faux : l’agent ne remplace pas un produit de sa propre initiative. Il applique la consigne reçue et alerte le relais.",
+          },
+        },
+        {
+          title: "Vrai ou faux : signaler le stock bas",
+          type: "true_false",
+          instructions: "Déduire la conduite à tenir quand le stock baisse.",
+          payload: {
+            statement: "S’il reste peu de gants, l’agent peut poursuivre l’activité mais doit signaler l’état du stock.",
+            correctAnswer: true,
+            explanation: "Vrai : il exploite la ressource disponible et prévient le professionnel chargé des stocks.",
+          },
+        },
+        {
+          title: "Vrai ou faux : le contexte, c’est seulement le lieu",
+          type: "true_false",
+          instructions: "Expliquer ce que comprend le contexte d’une activité.",
+          payload: {
+            statement: "Le contexte de l’activité, c’est seulement la pièce où l’on travaille.",
+            correctAnswer: false,
+            explanation: "Faux : il comprend le lieu, les équipements, les matériels, les produits disponibles et le protocole.",
+          },
+        },
+      ],
+    },
+    {
+      title: "Décrire un environnement qui facilite ou limite le déplacement",
+      description:
+        "Tu vas apprendre à repérer ce qui aide ou gêne M. Karim pour se déplacer dans sa chambre et à proposer une adaptation avec son accord.",
+      activities: [
+        {
+          title: "À retenir : environnement facilitant ou limitant",
+          type: "content",
+          instructions: "Repérer les caractéristiques d’un environnement facilitant.",
+          payload: {
+            body: "Un environnement facilitant aide la personne à se déplacer et à agir seule, en sécurité : barres d’appui, sol antidérapant, éclairage suffisant, sonnette à portée de main, passage dégagé.\n\nUn environnement limitant gêne le déplacement et augmente le risque de chute : tapis, câble au sol, éclairage hors service, meuble dans le trajet, chaussons ouverts à l’arrière.\n\nUn même élément peut devenir un obstacle selon les capacités de la personne.\n\nJ’observe le trajet réel de la personne : lit, fauteuil, salle d’eau, sonnette.\n\nJ’adapte dans mes limites : dégager, déplacer un objet léger, signaler. Je recherche l’accord de la personne avant de modifier son espace. Ce que je ne peux pas régler, je le transmets au professionnel compétent.",
+          },
+        },
+        {
+          title: "Jeu : facilitateur ou obstacle",
+          type: "sorting",
+          instructions: "Classer chaque élément selon qu’il facilite ou gêne le déplacement de M. Karim.",
+          payload: {
+            prompt: "M. Karim se déplace avec une canne. Range chaque élément de sa chambre.",
+            categories: [
+              { id: "facilitateur", label: "Facilite le déplacement" },
+              { id: "obstacle", label: "Gêne le déplacement" },
+            ],
+            items: [
+              { id: "barres", label: "Barres d’appui près des toilettes", categoryId: "facilitateur" },
+              { id: "antiderapant", label: "Sol antidérapant", categoryId: "facilitateur" },
+              { id: "sonnette", label: "Sonnette à portée de main", categoryId: "facilitateur" },
+              { id: "tapis", label: "Tapis devant le lit", categoryId: "obstacle" },
+              { id: "lumiere", label: "Éclairage de nuit hors service", categoryId: "obstacle" },
+              { id: "fauteuil", label: "Fauteuil éloigné du passage vers la salle d’eau", categoryId: "obstacle" },
+              { id: "cable", label: "Câble qui traverse le passage", categoryId: "obstacle" },
+              { id: "chaussons", label: "Chaussons ouverts à l’arrière", categoryId: "obstacle" },
+            ],
+            explanation:
+              "La description part de faits observés, pas d’une impression. Chaque obstacle augmente le risque de chute.",
+          },
+        },
+        {
+          title: "Jeu : dans mon rôle ou pas",
+          type: "sorting",
+          instructions: "Classer chaque adaptation selon qu’elle relève ou non du rôle de l’agent.",
+          payload: {
+            prompt: "Pour sécuriser la chambre de M. Karim, range chaque action.",
+            categories: [
+              { id: "role", label: "Je peux le faire, avec son accord" },
+              { id: "signaler", label: "Je le signale au professionnel compétent" },
+            ],
+            items: [
+              { id: "tapis", label: "Retirer ou déplacer le tapis hors du trajet", categoryId: "role" },
+              { id: "fauteuil", label: "Rapprocher le fauteuil du trajet", categoryId: "role" },
+              { id: "passage", label: "Dégager le passage", categoryId: "role" },
+              { id: "ampoule", label: "Remplacer l’ampoule de l’éclairage de nuit", categoryId: "signaler" },
+              { id: "barre", label: "Réparer une barre d’appui qui bouge", categoryId: "signaler" },
+              { id: "amenagement", label: "Modifier durablement l’aménagement", categoryId: "signaler" },
+            ],
+            explanation:
+              "L’agent déplace un objet léger, dégage et signale. Les réparations et les changements durables relèvent d’autres professionnels.",
+          },
+        },
+        {
+          title: "Jeu : la transmission de ce qui n’est pas réglé",
+          type: "matching",
+          instructions: "Indiquer le contenu de chaque rubrique de la transmission.",
+          payload: {
+            prompt: "Relie chaque rubrique de la transmission à son contenu.",
+            pairs: [
+              { id: "date", left: "Date", right: "Mardi, 10 h" },
+              { id: "fait", left: "Fait observé", right: "Éclairage de nuit de la chambre de M. Karim hors service" },
+              { id: "action", left: "Action dans mon rôle", right: "Tapis déplacé hors du trajet avec l’accord de M. Karim" },
+              { id: "destinataire", left: "Destinataire", right: "Service de maintenance" },
+            ],
+            explanation:
+              "La transmission est datée, factuelle et adressée au bon professionnel. Un refus de la personne est aussi transmis, jamais contourné.",
+          },
+        },
+        {
+          title: "Quiz : M. Karim tient à son tapis",
+          type: "qcm",
+          instructions: "Justifier la réponse qui respecte M. Karim et sa sécurité.",
+          payload: {
+            question: "M. Karim tient à son tapis, souvenir de famille. Que proposes-tu ?",
+            choices: [
+              { id: "expliquer", label: "J’explique le risque de chute et je propose de le déplacer hors du trajet ou de le fixer" },
+              { id: "retirer", label: "Je le retire pendant son absence" },
+              { id: "laisser", label: "Je le laisse sans rien dire" },
+              { id: "jeter", label: "Je le jette pour sa sécurité" },
+            ],
+            correctChoiceIds: ["expliquer"],
+            explanation:
+              "Le risque est expliqué avec des mots simples, sans dramatiser. On propose une solution de remplacement et on respecte sa décision.",
+          },
+        },
+        {
+          title: "Quiz : le trajet à observer",
+          type: "qcm",
+          instructions: "Indiquer le trajet à observer dans la chambre.",
+          payload: {
+            question: "Quel trajet observes-tu pour repérer les obstacles ?",
+            choices: [
+              { id: "reel", label: "Le trajet réel de la personne : lit, fauteuil, salle d’eau, sonnette" },
+              { id: "agent", label: "Le trajet du chariot d’entretien" },
+              { id: "couloir", label: "Seulement le couloir de l’étage" },
+            ],
+            correctChoiceIds: ["reel"],
+            explanation: "On regarde la chambre du point de vue de la personne qui s’y déplace, avec ses capacités et ses aides.",
+          },
+        },
+        {
+          title: "Quiz : un environnement facilitant",
+          type: "qcm",
+          instructions: "Identifier les caractéristiques d’un environnement facilitant.",
+          payload: {
+            question: "Quelles caractéristiques rendent un environnement facilitant ? Plusieurs réponses sont possibles.",
+            choices: [
+              { id: "eclairage", label: "Un éclairage suffisant" },
+              { id: "passage", label: "Un passage dégagé" },
+              { id: "sonnette", label: "Une sonnette à portée de main" },
+              { id: "tapis", label: "Un tapis épais au pied du lit" },
+            ],
+            correctChoiceIds: ["eclairage", "passage", "sonnette"],
+            explanation: "Le tapis épais gêne le passage d’une canne ou d’un déambulateur et augmente le risque de chute.",
+          },
+        },
+        {
+          title: "Vrai ou faux : réaménager sans prévenir",
+          type: "true_false",
+          instructions: "Expliquer pourquoi l’accord de la personne est recherché.",
+          payload: {
+            statement: "Pour la sécurité de M. Karim, on peut réaménager sa chambre sans lui en parler.",
+            correctAnswer: false,
+            explanation: "Faux : c’est son espace privé. On l’informe et on recherche son accord avant toute modification.",
+          },
+        },
+        {
+          title: "Vrai ou faux : un élément peut changer de rôle",
+          type: "true_false",
+          instructions: "Déduire l’effet d’un même élément selon la personne.",
+          payload: {
+            statement: "Un même élément peut aider une personne et devenir un obstacle pour une autre.",
+            correctAnswer: true,
+            explanation: "Vrai : tout dépend des capacités de la personne. Un fauteuil bien placé aide à se relever, mal placé il bloque le passage.",
+          },
+        },
+        {
+          title: "Vrai ou faux : la barre d’appui qui bouge",
+          type: "true_false",
+          instructions: "Indiquer la conduite à tenir face à une barre d’appui qui bouge.",
+          payload: {
+            statement: "Une barre d’appui qui bouge peut encore servir en attendant la maintenance.",
+            correctAnswer: false,
+            explanation: "Faux : on ne l’utilise pas, on sécurise dans ses limites et on alerte la maintenance.",
+          },
+        },
+      ],
+    },
+    {
+      title: "Repérer un seuil d’alerte et prévenir le bon professionnel",
+      description:
+        "Tu vas apprendre à prévoir le matériel dont un résident a besoin, à lire un état de stock et à signaler ce qui va manquer.",
+      activities: [
+        {
+          title: "À retenir : besoins, stock et seuil d’alerte",
+          type: "content",
+          instructions: "Repérer les étapes pour signaler un article qui va manquer.",
+          payload: {
+            body: "Les besoins en matériels et produits partent des actes réalisés avec la personne, pas d’une liste générale. Les quantités tiennent compte du nombre de changes ou de toilettes de la journée.\n\nUn seuil d’alerte est la quantité restante à partir de laquelle l’article doit être signalé. Je compare la quantité restante au seuil.\n\nJe trace ma consommation dans le cahier de suivi : sans trace, l’état réel du stock n’est pas connu.\n\nJ’alerte le professionnel chargé de la gestion des stocks avec une fiche précise : article, quantité restante, seuil, date, besoin prévu.\n\nJe pense au week-end, quand il n’y a pas de livraison. Je ne remplace jamais un produit prévu par un autre de ma propre initiative. Ce qui relève du soin, comme une crème prescrite, est géré par l’infirmière.",
+          },
+        },
+        {
+          title: "Jeu : sous le seuil ou non",
+          type: "sorting",
+          instructions: "Classer chaque article selon qu’il doit être signalé ou non.",
+          payload: {
+            prompt: "Vendredi matin, compare chaque article de la réserve à son seuil d’alerte.",
+            categories: [
+              { id: "signaler", label: "À signaler avant le week-end" },
+              { id: "ok", label: "Pas d’alerte" },
+            ],
+            items: [
+              { id: "gants", label: "Gants taille M : 1 boîte, seuil 3", categoryId: "signaler" },
+              { id: "protections", label: "Protections de nuit : 2 paquets, seuil 5", categoryId: "signaler" },
+              { id: "lavettes", label: "Lavettes : 12, seuil 10", categoryId: "ok" },
+              { id: "savon", label: "Savon sans rinçage : 4 flacons, seuil 2", categoryId: "ok" },
+            ],
+            explanation:
+              "Les gants et les protections sont sous le seuil : on les signale. Les lavettes et le savon sont au-dessus : pas d’alerte.",
+          },
+        },
+        {
+          title: "Jeu : de la personne au matériel",
+          type: "matching",
+          instructions: "Identifier le matériel ou le produit nécessaire à chaque résident.",
+          payload: {
+            prompt: "Relie chaque résident au matériel ou au produit qu’il utilise.",
+            pairs: [
+              { id: "denise", left: "Mme Denise, chaque nuit", right: "Des protections" },
+              { id: "karim", left: "M. Karim, toilette au lavabo avec aide partielle", right: "Des lingettes et un savon sans rinçage" },
+              { id: "rose", left: "Mme Rose, crème prescrite", right: "Gérée et rangée par l’infirmière" },
+            ],
+            explanation:
+              "Les besoins se déduisent des actes réalisés. Ce qui relève du soin n’est pas pris en charge par l’agent.",
+          },
+        },
+        {
+          title: "Jeu : la fiche d’alerte complète",
+          type: "matching",
+          instructions: "Indiquer le contenu de chaque rubrique de la fiche d’alerte pour les gants.",
+          payload: {
+            prompt: "Relie chaque rubrique de la fiche d’alerte à son contenu.",
+            pairs: [
+              { id: "article", left: "Article", right: "Gants taille M" },
+              { id: "quantite", left: "Quantité restante", right: "1 boîte" },
+              { id: "seuil", left: "Seuil", right: "3 boîtes" },
+              { id: "besoin", left: "Besoin prévu", right: "Toilettes du week-end, sans livraison" },
+              { id: "destinataire", left: "Destinataire", right: "Responsable du stock" },
+            ],
+            explanation:
+              "Une fiche complète permet au responsable du stock de commander la bonne quantité à temps. Elle est datée et tracée dans le cahier de suivi.",
+          },
+        },
+        {
+          title: "Quiz : à qui signaler",
+          type: "qcm",
+          instructions: "Identifier le professionnel destinataire de l’alerte sur le stock.",
+          payload: {
+            question: "Il reste une boîte de gants pour un seuil de trois. À qui adresses-tu la fiche d’alerte ?",
+            choices: [
+              { id: "stock", label: "Au professionnel chargé de la gestion des stocks" },
+              { id: "maintenance", label: "À la maintenance" },
+              { id: "famille", label: "À la famille d’un résident" },
+              { id: "personne", label: "À personne, la livraison arrivera" },
+            ],
+            correctChoiceIds: ["stock"],
+            explanation: "L’alerte va au professionnel en charge des stocks, avec l’article, la quantité, le seuil, la date et le besoin prévu.",
+          },
+        },
+        {
+          title: "Quiz : en attendant la livraison",
+          type: "qcm",
+          instructions: "Repérer ce que tu fais en attendant la livraison.",
+          payload: {
+            question: "En attendant la livraison des protections, que fais-tu ? Plusieurs réponses sont possibles.",
+            choices: [
+              { id: "economiser", label: "J’utilise ce qui reste sans gaspiller" },
+              { id: "informer", label: "J’informe l’équipe" },
+              { id: "tracer", label: "Je trace l’alerte dans le cahier de suivi" },
+              { id: "remplacer", label: "Je les remplace par un autre modèle trouvé dans un placard" },
+            ],
+            correctChoiceIds: ["economiser", "informer", "tracer"],
+            explanation: "On ne remplace pas un produit prévu par un autre de sa propre initiative.",
+          },
+        },
+        {
+          title: "Quiz : le seuil d’alerte",
+          type: "qcm",
+          instructions: "Définir le seuil d’alerte.",
+          payload: {
+            question: "Qu’est-ce qu’un seuil d’alerte ?",
+            choices: [
+              { id: "quantite", label: "La quantité restante à partir de laquelle l’article doit être signalé" },
+              { id: "maximum", label: "La quantité maximale qu’on peut ranger dans la réserve" },
+              { id: "date", label: "La date limite d’utilisation d’un produit" },
+            ],
+            correctChoiceIds: ["quantite"],
+            explanation: "Quand la quantité restante atteint ou passe sous le seuil, on signale l’article.",
+          },
+        },
+        {
+          title: "Vrai ou faux : le cahier de suivi",
+          type: "true_false",
+          instructions: "Expliquer pourquoi on remplit le cahier de suivi.",
+          payload: {
+            statement: "Si le cahier de suivi n’est pas rempli, on ne connaît pas l’état réel du stock.",
+            correctAnswer: true,
+            explanation: "Vrai : le cahier n’a pas été rempli depuis mardi, la réserve peut donc être plus vide que prévu.",
+          },
+        },
+        {
+          title: "Vrai ou faux : les besoins d’une liste générale",
+          type: "true_false",
+          instructions: "Justifier la réponse avec la façon de calculer les besoins.",
+          payload: {
+            statement: "On prévoit le matériel d’un résident à partir d’une liste générale, la même pour tous.",
+            correctAnswer: false,
+            explanation: "Faux : les besoins partent des actes réellement réalisés avec la personne et de ses habitudes.",
+          },
+        },
+        {
+          title: "Vrai ou faux : penser au week-end",
+          type: "true_false",
+          instructions: "Déduire l’effet du week-end sur le besoin prévu.",
+          payload: {
+            statement: "Le vendredi, le besoin prévu doit tenir compte du week-end, quand il n’y a pas de livraison.",
+            correctAnswer: true,
+            explanation: "Vrai : il faut assez de matériel jusqu’à la prochaine livraison, sinon on manquera le dimanche.",
           },
         },
       ],

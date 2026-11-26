@@ -2,6 +2,14 @@ import { TeachingAreaKind } from "../../src/generated/prisma/enums";
 
 import type { InitialLearningSequence } from "./catalog-types";
 import { bloc2TAagaCt3Sequence } from "./bloc2-taaga-ct3";
+import { bloc2TAagaCt4Sequence } from "./bloc2-taaga-ct4";
+import { bloc2TAagaCt34Sequence } from "./bloc2-taaga-ct34";
+import { bloc2TAagaC211Sequence } from "./bloc2-taaga-c211";
+import { bloc2TAagaC213Sequence } from "./bloc2-taaga-c213";
+import { bloc2TAagaC214Sequence } from "./bloc2-taaga-c214";
+import { bloc2TAagaC216Sequence } from "./bloc2-taaga-c216";
+import { bloc2TAagaC221Sequence } from "./bloc2-taaga-c221";
+import { bloc2TAagaC222Sequence } from "./bloc2-taaga-c222";
 import { pse1AeroA8Sequence } from "./pse-1aero-a8";
 import { pse1AeroC3Sequence } from "./pse-1aero-c3";
 import { pse1AeroC4Sequence } from "./pse-1aero-c4";
@@ -447,5 +455,69 @@ export const contentImports: readonly ContentImport[] = [
     teachingArea: "Bloc 2",
     teachingAreaKind: TeachingAreaKind.BLOCK,
     sequence: bloc2TAagaCt3Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaCt4Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaCt34Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC211Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC213Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC214Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC216Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC221Sequence,
+  },
+  {
+    program: "CAP",
+    level: "Terminale",
+    classroom: "T AAGA",
+    teachingArea: "Bloc 2",
+    teachingAreaKind: TeachingAreaKind.BLOCK,
+    sequence: bloc2TAagaC222Sequence,
   },
 ];

@@ -41,6 +41,7 @@ objectif par objectif. C'est ce qui permet de justifier une activité si on la c
 | T AAGA | PSE (module C5) | [`mapping-pedagogique-t-aaga-c5.md`](mapping-pedagogique-t-aaga-c5.md) |
 | T AAGA | PSE (modules C4, C6, C7, A2, A7, D2, D1, D3) | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
 | T AAGA | Bloc 2 | [`mapping-pedagogique-t-aaga-bloc2.md`](mapping-pedagogique-t-aaga-bloc2.md) |
+| T AAGA | Bloc 2 (séquences 2 à 6 du cours) | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
 
 ## Le reste du projet
 

@@ -65,6 +65,15 @@ En pratique : une première passe en `simulation` pour regarder, une seconde en
 | T AAGA / PSE | `D1. L’assurance` | 2 séances, 26 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
 | T AAGA / PSE | `D3. Les achats` | 2 séances, 27 activités | [`mapping-pedagogique-t-aaga-seq3-6.md`](mapping-pedagogique-t-aaga-seq3-6.md) |
 | T AAGA / Bloc 2 | `CT3. Cadre d’intervention, autonomie et ressources` | 7 séances, 52 activités | [`mapping-pedagogique-t-aaga-bloc2.md`](mapping-pedagogique-t-aaga-bloc2.md) |
+| T AAGA / Bloc 2 | `CT3. Cadre d’intervention, autonomie et ressources` | 3 séances ajoutées, 30 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `CT4. Communiquer et écouter la personne âgée` | 3 séances, 31 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `CT3.4. Éthique, droits et secret professionnel` | 4 séances, 41 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.1.1 et C2.1.2. Le lit, le confort et le sommeil` | 3 séances, 31 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.1.3. Accompagner la mobilité et les déplacements` | 3 séances, 31 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.1.4 et C2.1.5. Présentation de soi, repas et continence` | 4 séances, 41 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.1.6. Surveiller, alerter et transmettre` | 4 séances, 41 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.2.1. Entretenir la chambre et la salle d’eau` | 3 séances, 31 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
+| T AAGA / Bloc 2 | `C2.2.2. Personnaliser l’espace privé et garder le lien` | 3 séances, 31 activités | [`mapping-pedagogique-t-aaga-bloc2-s2-s6.md`](mapping-pedagogique-t-aaga-bloc2-s2-s6.md) |
 
 ## Équilibrer les blocs d'une séance
 
